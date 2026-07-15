@@ -1,0 +1,32 @@
+   ▲ Next.js 15.5.20
+
+   Creating an optimized production build ...
+Failed to compile.
+
+./src/app/admin/dashboard/page.tsx
+Module not found: Can't resolve '@/stores/authStore'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./src/app/admin/dashboard/page.tsx
+Module not found: Can't resolve '@/components/ui/Button'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./src/app/admin/dashboard/page.tsx
+Module not found: Can't resolve '@heroicons/react/24/outline'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./src/app/checkout/page.tsx
+Module not found: Can't resolve '@/stores/cartStore'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./src/app/checkout/page.tsx
+Module not found: Can't resolve '@/stores/authStore'
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+> Build failed because of webpack errors
